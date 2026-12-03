@@ -44,4 +44,12 @@
   <img src="https://streak-stats.demolab.com?user=SakerLy&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 </div>
 
+### Contribution snake
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SakerLy/sakerly/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SakerLy/sakerly/output/github-snake.svg" />
+  <img alt="Snake eating my contributions" src="https://raw.githubusercontent.com/SakerLy/sakerly/output/github-snake.svg" width="100%" />
+</picture>
+
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=100&section=footer" width="100%" />
