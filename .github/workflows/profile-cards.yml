@@ -38,12 +38,27 @@ jobs:
           THEME: github
           AUTO_PUSH: false
 
-      - name: Commit cards
+      # The website reads this snapshot instead of calling the GitHub API from each visitor's browser
+      # (unauthenticated API calls are capped at 60 per hour per IP and then fail with 403).
+      - name: Snapshot GitHub data for the website
+        env:
+          OWNER: ${{ github.repository_owner }}
+        run: |
+          api() { curl -fsSL -H "Authorization: Bearer $GITHUB_TOKEN" "https://api.github.com/$1"; }
+          mkdir -p data
+          api "users/$OWNER" > "$RUNNER_TEMP/user.json"
+          api "users/$OWNER/repos?sort=pushed&per_page=100" > "$RUNNER_TEMP/repos.json"
+          jq -n --slurpfile u "$RUNNER_TEMP/user.json" --slurpfile r "$RUNNER_TEMP/repos.json" '{
+            user: {public_repos: $u[0].public_repos, followers: $u[0].followers},
+            repos: [$r[0][] | {name, html_url, description, language, stargazers_count, fork, pushed_at}]
+          }' > data/github.json
+
+      - name: Commit cards and data
         run: |
           mv "$RUNNER_TEMP/github_dark" profile-summary-card-output/github_dark
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -A profile-summary-card-output
+          git add -A profile-summary-card-output data
           git diff --cached --quiet && exit 0
-          git commit -m "Generate profile summary cards"
+          git commit -m "Update profile cards and site data"
           git push

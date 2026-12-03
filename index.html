@@ -370,16 +370,23 @@
           </div>
         </article>`).join("");
     }
-    const gh = path => fetch("https://api.github.com" + path).then(r => r.ok ? r.json() : Promise.reject(new Error(r.status)));
-    gh(`/users/${USER}/repos?sort=pushed&per_page=100`)
-      .then(list => {
+    // Daily snapshot written by the profile-cards workflow. The live API is only a fallback:
+    // without a token it allows 60 requests per hour per visitor IP, then answers 403.
+    const SNAPSHOT = `https://raw.githubusercontent.com/${USER}/sakerly/main/data/github.json`;
+    const getJSON = url => fetch(url).then(r => r.ok ? r.json() : Promise.reject(new Error(r.status)));
+    const api = path => getJSON("https://api.github.com" + path);
+    getJSON(SNAPSHOT)
+      .catch(() => Promise.all([api(`/users/${USER}`), api(`/users/${USER}/repos?sort=pushed&per_page=100`)])
+        .then(([user, repos]) => ({ user, repos })))
+      .then(({ user, repos: list }) => {
         const own = list.filter(x => !x.fork);
+        $("s-repos").textContent = user.public_repos;
+        $("s-followers").textContent = user.followers;
         $("s-stars").textContent = own.reduce((s, x) => s + x.stargazers_count, 0);
         repos = own.filter(x => x.name.toLowerCase() !== USER.toLowerCase()).slice(0, 6);
       })
       .catch(e => { repos = e; })
       .finally(renderRepos);
-    gh(`/users/${USER}`).then(u => { $("s-repos").textContent = u.public_repos; $("s-followers").textContent = u.followers; }).catch(() => {});
 
     // Spotlight on cards
     document.addEventListener("pointermove", e => {
