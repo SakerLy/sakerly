@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280" role="img" aria-label="Hi, I'm SakerLy - Software Engineering Student and Full-stack Web Developer">
+  <style>
+    .t { font-family: 'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif; }
+    .m { font-family: 'JetBrains Mono', Consolas, 'Courier New', monospace; }
+    .fade { opacity: 0; animation: in .9s ease forwards; }
+    .d1 { animation-delay: .15s; } .d2 { animation-delay: .4s; } .d3 { animation-delay: .65s; }
+    @keyframes in { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+    .cur { animation: blink 1s steps(1) infinite; }
+    @keyframes blink { 50% { opacity: 0; } }
+    .glow { animation: drift 9s ease-in-out infinite alternate; }
+    @keyframes drift { to { transform: translate(-60px, 20px); } }
+    @media (prefers-reduced-motion: reduce) { .fade, .cur, .glow { animation: none; opacity: 1; } }
+  </style>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0a0d14"/>
+      <stop offset="1" stop-color="#0d1b2e"/>
+    </linearGradient>
+    <linearGradient id="name" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#60a5fa"/>
+      <stop offset="1" stop-color="#22d3ee"/>
+    </linearGradient>
+    <radialGradient id="blob" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#2563eb" stop-opacity=".45"/>
+      <stop offset="1" stop-color="#2563eb" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="blob2" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#06b6d4" stop-opacity=".3"/>
+      <stop offset="1" stop-color="#06b6d4" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.2" fill="#94a3b8" fill-opacity=".14"/>
+    </pattern>
+    <clipPath id="card"><rect width="1200" height="280" rx="20"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#card)">
+    <rect width="1200" height="280" fill="url(#bg)"/>
+    <rect width="1200" height="280" fill="url(#dots)"/>
+    <circle class="glow" cx="1000" cy="40" r="260" fill="url(#blob)"/>
+    <circle class="glow" cx="760" cy="300" r="220" fill="url(#blob2)" style="animation-duration:12s"/>
+
+    <!-- terminal window on the right -->
+    <g transform="translate(830 70)"><g class="fade d3">
+      <rect width="300" height="140" rx="12" fill="#0b1220" fill-opacity=".85" stroke="#1e3a5f"/>
+      <circle cx="20" cy="20" r="5" fill="#ef4444" fill-opacity=".8"/>
+      <circle cx="38" cy="20" r="5" fill="#f59e0b" fill-opacity=".8"/>
+      <circle cx="56" cy="20" r="5" fill="#22c55e" fill-opacity=".8"/>
+      <text class="m" x="20" y="62" font-size="15" fill="#64748b">$ <tspan fill="#e2e8f0">whoami</tspan></text>
+      <text class="m" x="20" y="88" font-size="15" fill="#22d3ee">SE student · full-stack</text>
+      <text class="m" x="20" y="114" font-size="15" fill="#64748b">$ <tspan class="cur" fill="#60a5fa">▍</tspan></text>
+    </g></g>
+  </g>
+  <rect x=".5" y=".5" width="1199" height="279" rx="19.5" fill="none" stroke="#1e293b"/>
+
+  <text class="m fade" x="64" y="88" font-size="20" fill="#22d3ee">&gt;_ hello, world</text>
+  <text class="t fade d1" x="62" y="160" font-size="64" font-weight="800" fill="#f1f5f9" letter-spacing="-1.5">Hi, I'm <tspan fill="url(#name)">SakerLy</tspan></text>
+  <text class="t fade d2" x="64" y="208" font-size="22" fill="#94a3b8">Software Engineering Student  ·  Full-stack Web Developer</text>
+</svg>

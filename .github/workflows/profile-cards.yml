@@ -12,17 +12,38 @@ concurrency:
   group: profile-cards
   cancel-in-progress: true
 
+env:
+  # A personal access token (secret SUMMARY_GITHUB_TOKEN) gives fuller stats; falls back to the built-in token.
+  GITHUB_TOKEN: ${{ secrets.SUMMARY_GITHUB_TOKEN || secrets.GITHUB_TOKEN }}
+
 jobs:
   cards:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+
+      # The action wipes its output folder on every run, so build the dark set, park it, then build the light set.
       - uses: vn7n24fzkq/github-profile-summary-cards@release
-        env:
-          # A personal access token (secret SUMMARY_GITHUB_TOKEN) gives fuller stats; falls back to the built-in token.
-          GITHUB_TOKEN: ${{ secrets.SUMMARY_GITHUB_TOKEN || secrets.GITHUB_TOKEN }}
         with:
           USERNAME: ${{ github.repository_owner }}
-          BRANCH_NAME: main
           TIME_ZONE: Asia/Ho_Chi_Minh
-          THEME: tokyonight
+          THEME: github_dark
+          AUTO_PUSH: false
+      - run: mv profile-summary-card-output/github_dark "$RUNNER_TEMP/github_dark"
+
+      - uses: vn7n24fzkq/github-profile-summary-cards@release
+        with:
+          USERNAME: ${{ github.repository_owner }}
+          TIME_ZONE: Asia/Ho_Chi_Minh
+          THEME: github
+          AUTO_PUSH: false
+
+      - name: Commit cards
+        run: |
+          mv "$RUNNER_TEMP/github_dark" profile-summary-card-output/github_dark
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A profile-summary-card-output
+          git diff --cached --quiet && exit 0
+          git commit -m "Generate profile summary cards"
+          git push
