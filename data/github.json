@@ -1,0 +1,44 @@
+{
+  "user": {
+    "public_repos": 4,
+    "followers": 2
+  },
+  "repos": [
+    {
+      "name": "sakerly",
+      "html_url": "https://github.com/SakerLy/sakerly",
+      "description": "SakerLy's Profile",
+      "language": "HTML",
+      "stargazers_count": 0,
+      "fork": false,
+      "pushed_at": "2026-12-04T07:43:06Z"
+    },
+    {
+      "name": "translate-managa",
+      "html_url": "https://github.com/SakerLy/translate-managa",
+      "description": "Translate Manga",
+      "language": "JavaScript",
+      "stargazers_count": 0,
+      "fork": false,
+      "pushed_at": "2026-11-30T03:48:15Z"
+    },
+    {
+      "name": "telegram-dl",
+      "html_url": "https://github.com/SakerLy/telegram-dl",
+      "description": "Telegram Media Downloader",
+      "language": "JavaScript",
+      "stargazers_count": 2,
+      "fork": false,
+      "pushed_at": "2026-11-28T13:11:56Z"
+    },
+    {
+      "name": "SupportDLPikPak",
+      "html_url": "https://github.com/SakerLy/SupportDLPikPak",
+      "description": "Supports downloading files from PikPak.",
+      "language": "Python",
+      "stargazers_count": 13,
+      "fork": false,
+      "pushed_at": "2026-11-07T12:23:10Z"
+    }
+  ]
+}
