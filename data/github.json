@@ -1,9 +1,18 @@
 {
   "user": {
-    "public_repos": 4,
+    "public_repos": 5,
     "followers": 2
   },
   "repos": [
+    {
+      "name": "pikpak-dl",
+      "html_url": "https://github.com/SakerLy/pikpak-dl",
+      "description": "PikPak downloader viết bằng Rust, giao diện TUI (beta)",
+      "language": "Rust",
+      "stargazers_count": 0,
+      "fork": false,
+      "pushed_at": "2026-12-12T13:08:26Z"
+    },
     {
       "name": "sakerly",
       "html_url": "https://github.com/SakerLy/sakerly",
@@ -11,7 +20,7 @@
       "language": "HTML",
       "stargazers_count": 0,
       "fork": false,
-      "pushed_at": "2026-12-11T05:41:55Z"
+      "pushed_at": "2026-12-12T05:41:10Z"
     },
     {
       "name": "translate-managa",
@@ -36,7 +45,7 @@
       "html_url": "https://github.com/SakerLy/SupportDLPikPak",
       "description": "Supports downloading files from PikPak.",
       "language": "Python",
-      "stargazers_count": 13,
+      "stargazers_count": 14,
       "fork": false,
       "pushed_at": "2026-11-07T12:23:10Z"
     }
