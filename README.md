@@ -1,69 +1,37 @@
-<div align="center">
+<a href="https://sakerly.github.io/sakerly/">
+  <img src="./assets/header.jpg" width="100%" alt="SakerLy · Full-stack Developer — Visit my portfolio" />
+</a>
 
-<img src="./assets/header.svg" width="100%" alt="Hi, I'm SakerLy - Software Engineering Student and Full-stack Web Developer" />
-
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=22D3EE&center=true&vCenter=true&width=520&lines=Software+Engineering+Student;Full-stack+Web+Developer;Building+tools+with+Python+%26+Rust;Always+learning+something+new" alt="Typing SVG" /></a>
-
-<a href="https://sakerly.github.io/sakerly/"><img src="https://img.shields.io/badge/Portfolio-sakerly.github.io-2563EB?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio" /></a>
-<img src="https://komarev.com/ghpvc/?username=SakerLy&style=for-the-badge&color=0891B2&label=Profile+views" alt="Profile views" />
-
-</div>
+<p align="center">
+  <a href="https://sakerly.github.io/sakerly/"><img src="https://img.shields.io/badge/Portfolio-FF5525?style=for-the-badge&logo=githubpages&logoColor=black" alt="Portfolio" /></a>
+  <a href="https://github.com/SakerLy?tab=repositories"><img src="https://img.shields.io/badge/Repositories-111111?style=for-the-badge&logo=github&logoColor=FF5525" alt="Repositories" /></a>
+  <img src="https://komarev.com/ghpvc/?username=SakerLy&style=for-the-badge&color=da3b13&label=Profile+views" alt="Profile views" />
+</p>
 
 ## About me
 
-- **Software Engineering (SE)** student
-- **Full-stack Web Developer**, mainly working with **JavaScript, Java, Python, PHP, Rust**
-- Frontend with **React, Tailwind CSS, Bootstrap**; backend with **Node.js, PHP (Laravel), Java**
-- Databases: **MySQL, Redis**
-- Building **tools** with **Python** and **Rust**
-- Love building clean, maintainable web applications
+I’m **SakerLy**, a Software Engineering student and full-stack web developer. I build web apps from the React interface down to the database. When I catch myself repeating a task, I like turning it into a small **Python** or **Rust** tool.
 
 ## Tech stack
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,java,python,php,rust,react,tailwind,bootstrap,nodejs,laravel,mysql,redis,git,vscode&perline=8" alt="Tech stack" />
-</p>
+| Area | Technologies |
+| :--- | :--- |
+| **Frontend** | HTML · CSS · JavaScript · React · Tailwind CSS · Bootstrap |
+| **Backend** | Node.js · Java · PHP · Laravel |
+| **Data** | MySQL · Redis |
+| **Tooling** | Python · Rust · Git · VS Code |
 
-## GitHub stats
+## GitHub activity
 
 <div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SakerLy/sakerly/main/profile-summary-card-output/github_dark/0-profile-details.svg" />
-  <img src="https://raw.githubusercontent.com/SakerLy/sakerly/main/profile-summary-card-output/github/0-profile-details.svg" width="100%" alt="Profile details" />
-</picture>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SakerLy/sakerly/main/profile-summary-card-output/github_dark/3-stats.svg" />
-  <img src="https://raw.githubusercontent.com/SakerLy/sakerly/main/profile-summary-card-output/github/3-stats.svg" width="49%" alt="Stats" />
-</picture>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SakerLy/sakerly/main/profile-summary-card-output/github_dark/4-productive-time.svg" />
-  <img src="https://raw.githubusercontent.com/SakerLy/sakerly/main/profile-summary-card-output/github/4-productive-time.svg" width="49%" alt="Productive time" />
-</picture>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SakerLy/sakerly/main/profile-summary-card-output/github_dark/1-repos-per-language.svg" />
-  <img src="https://raw.githubusercontent.com/SakerLy/sakerly/main/profile-summary-card-output/github/1-repos-per-language.svg" width="49%" alt="Top languages by repo" />
-</picture>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SakerLy/sakerly/main/profile-summary-card-output/github_dark/2-most-commit-language.svg" />
-  <img src="https://raw.githubusercontent.com/SakerLy/sakerly/main/profile-summary-card-output/github/2-most-commit-language.svg" width="49%" alt="Top languages by commit" />
-</picture>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=SakerLy&card_width=700&card_height=200&border=2E343B&background=0D1117&stroke=30363D&ring=1F6FEB&fire=22D3EE&currStreakNum=58A6FF&sideNums=E6EDF3&currStreakLabel=58A6FF&sideLabels=8B949E&dates=8B949E" />
-  <img src="https://streak-stats.demolab.com?user=SakerLy&card_width=700&card_height=200&border=E4E2E2&background=FFFFFF&stroke=D0D7DE&ring=0969DA&fire=0891B2&currStreakNum=0969DA&sideNums=1F2328&currStreakLabel=0969DA&sideLabels=57606A&dates=57606A" width="100%" alt="GitHub streak" />
-</picture>
-
+  <img src="./assets/activity.svg" width="100%" alt="Monthly contributions, stars, commits, pull requests, issues and repositories contributed to" />
+  <img src="./assets/hours.svg" width="49%" alt="Commits by hour in Vietnam" />
+  <img src="./assets/languages.svg" width="49%" alt="Language percentages by repository and commit" />
+  <img src="https://streak-stats.demolab.com?user=SakerLy&card_width=700&card_height=200&border=342821&background=0B0B0B&stroke=342821&ring=FF5525&fire=FF952F&currStreakNum=FFF7ED&sideNums=FFF7ED&currStreakLabel=FF6331&sideLabels=E5DAD4&dates=BDAFA8" width="100%" alt="GitHub streak" />
 </div>
 
-## Contribution snake
+<img src="https://raw.githubusercontent.com/SakerLy/sakerly/output/github-snake-dark.svg" width="100%" alt="Snake animation across my contribution graph" />
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SakerLy/sakerly/output/github-snake-dark.svg" />
-  <img src="https://raw.githubusercontent.com/SakerLy/sakerly/output/github-snake.svg" width="100%" alt="Snake eating my contributions" />
-</picture>
-
-<br />
-<img src="./assets/footer.svg" width="100%" alt="Thanks for stopping by!" />
+<a href="https://sakerly.github.io/sakerly/#projects">
+  <img src="./assets/footer.svg" width="100%" alt="Explore my projects" />
+</a>

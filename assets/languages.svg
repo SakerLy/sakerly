@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 456 276" width="456" height="276" font-family="Segoe UI,Arial,sans-serif">
+<title>Language shares by repository and commit</title>
+<defs>
+  <linearGradient id="fire" x2="0" y2="1">
+    <stop stop-color="#ffab58"/><stop offset="1" stop-color="#ff3a0b"/>
+  </linearGradient>
+  <linearGradient id="mist" x2="0" y2="1">
+    <stop stop-color="#ff5320" stop-opacity=".45"/><stop offset="1" stop-color="#ff3900" stop-opacity=".02"/>
+  </linearGradient>
+</defs>
+<rect x="0" y="0" width="456" height="276" rx="20" fill="#101010"/>
+<text x="26" y="40" text-anchor="start" font-size="23" font-weight="700" fill="#fffaf6">Language mix</text><text x="26" y="78" text-anchor="start" font-size="16" font-weight="500" fill="#c1b8b3">By repository</text><rect x="26" y="90" width="161.59999999999997" height="14" rx="0" fill="#ff5826"/><rect x="187.59999999999997" y="90" width="80.79999999999998" height="14" rx="0" fill="#ffae56"/><rect x="268.4" y="90" width="80.79999999999998" height="14" rx="0" fill="#fae2bf"/><rect x="349.19999999999993" y="90" width="80.79999999999998" height="14" rx="0" fill="#ff8a85"/><text x="26" y="126" text-anchor="start" font-size="15" font-weight="600" fill="#ff5826">JavaScript 40%</text><text x="233" y="126" text-anchor="start" font-size="15" font-weight="600" fill="#ffae56">Python 20%</text><text x="26" y="146" text-anchor="start" font-size="15" font-weight="600" fill="#fae2bf">HTML 20%</text><text x="233" y="146" text-anchor="start" font-size="15" font-weight="600" fill="#ff8a85">Rust 20%</text><text x="26" y="176" text-anchor="start" font-size="16" font-weight="500" fill="#c1b8b3">By commit</text><rect x="26" y="188" width="154.7234042553191" height="14" rx="0" fill="#ffae56"/><rect x="180.7234042553191" y="188" width="137.53191489361703" height="14" rx="0" fill="#ff5826"/><rect x="318.2553191489361" y="188" width="94.55319148936171" height="14" rx="0" fill="#fae2bf"/><rect x="412.80851063829783" y="188" width="17.191489361702153" height="14" rx="0" fill="#ff8a85"/><text x="26" y="224" text-anchor="start" font-size="15" font-weight="600" fill="#ffae56">Python 38%</text><text x="233" y="224" text-anchor="start" font-size="15" font-weight="600" fill="#ff5826">JavaScript 34%</text><text x="26" y="244" text-anchor="start" font-size="15" font-weight="600" fill="#fae2bf">HTML 23%</text><text x="233" y="244" text-anchor="start" font-size="15" font-weight="600" fill="#ff8a85">Rust 4%</text>
+</svg>

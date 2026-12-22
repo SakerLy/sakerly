@@ -1,28 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="110" viewBox="0 0 1200 110" role="img" aria-label="Thanks for visiting">
-  <style>
-    .t { font-family: 'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif; }
-    .wave { animation: sway 8s ease-in-out infinite alternate; }
-    @keyframes sway { to { transform: translateX(-120px); } }
-    @media (prefers-reduced-motion: reduce) { .wave { animation: none; } }
-  </style>
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#0a0d14"/>
-      <stop offset="1" stop-color="#0d1b2e"/>
-    </linearGradient>
-    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#2563eb" stop-opacity="0"/>
-      <stop offset=".5" stop-color="#22d3ee"/>
-      <stop offset="1" stop-color="#2563eb" stop-opacity="0"/>
-    </linearGradient>
-    <clipPath id="card"><rect width="1200" height="110" rx="20"/></clipPath>
-  </defs>
-  <g clip-path="url(#card)">
-    <rect width="1200" height="110" fill="url(#bg)"/>
-    <path class="wave" d="M0 92 C 150 70, 300 110, 450 92 S 750 70, 900 92 S 1200 110, 1350 92 V110 H0Z" fill="#2563eb" fill-opacity=".18"/>
-    <path class="wave" d="M0 100 C 200 84, 350 112, 550 100 S 900 84, 1100 100 S 1300 112, 1400 100 V110 H0Z" fill="#06b6d4" fill-opacity=".14" style="animation-duration:11s"/>
-  </g>
-  <rect x=".5" y=".5" width="1199" height="109" rx="19.5" fill="none" stroke="#1e293b"/>
-  <rect x="450" y="66" width="300" height="2" fill="url(#line)"/>
-  <text class="t" x="600" y="50" text-anchor="middle" font-size="22" font-weight="600" fill="#e2e8f0">Thanks for stopping by!</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 86">
+  <rect width="960" height="86" rx="10" fill="#090909"/>
+  <path d="M0 66L98 27 174 57 241 47 369 86H0M960 20L838 71 791 54 619 86H960" fill="#591907"/>
+  <path d="M0 42L125 69 173 53 287 86H0M960 49L875 40 746 86H960" fill="#ff5022"/>
+  <text x="480" y="52" text-anchor="middle" font-family="Arial,sans-serif" font-size="26" font-weight="bold" fill="#fff7ef">Explore my projects <tspan fill="#ff5828">↗</tspan></text>
 </svg>
