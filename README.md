@@ -30,7 +30,7 @@ I’m **SakerLy**, a Software Engineering student and full-stack web developer. 
   <img src="https://streak-stats.demolab.com?user=SakerLy&card_width=700&card_height=200&border=342821&background=0B0B0B&stroke=342821&ring=FF5525&fire=FF952F&currStreakNum=FFF7ED&sideNums=FFF7ED&currStreakLabel=FF6331&sideLabels=E5DAD4&dates=BDAFA8" width="100%" alt="GitHub streak" />
 </div>
 
-<img src="https://raw.githubusercontent.com/SakerLy/sakerly/output/github-snake-dark.svg" width="100%" alt="Snake animation across my contribution graph" />
+<img src="https://raw.githubusercontent.com/SakerLy/sakerly/output/sakerly-fire-snake.svg" width="100%" alt="Contribution Snake with a fiery trail and active-day counter" />
 
 <a href="https://sakerly.github.io/sakerly/#projects">
   <img src="./assets/footer.svg" width="100%" alt="Explore my projects" />
