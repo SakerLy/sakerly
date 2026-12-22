@@ -27,6 +27,7 @@ jobs:
         run: |
           mkdir -p dist
           node scripts/snake.mjs calendar.svg dist/github-snake-dark.svg dist/github-snake.svg
+          cp dist/github-snake-dark.svg dist/sakerly-fire-snake.svg
 
       # The SVGs live on a separate "output" branch so main isn't flooded with commits.
       - uses: crazy-max/ghaction-github-pages@v4
