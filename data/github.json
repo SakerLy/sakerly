@@ -11,7 +11,16 @@
       "language": "JavaScript",
       "stargazers_count": 0,
       "fork": false,
-      "pushed_at": "2026-12-24T05:44:13Z"
+      "pushed_at": "2026-12-25T05:33:53Z"
+    },
+    {
+      "name": "translate-managa",
+      "html_url": "https://github.com/SakerLy/translate-managa",
+      "description": "Translate Manga",
+      "language": "JavaScript",
+      "stargazers_count": 0,
+      "fork": false,
+      "pushed_at": "2026-12-24T10:09:57Z"
     },
     {
       "name": "telegram-dl",
@@ -30,15 +39,6 @@
       "stargazers_count": 0,
       "fork": false,
       "pushed_at": "2026-12-12T13:08:26Z"
-    },
-    {
-      "name": "translate-managa",
-      "html_url": "https://github.com/SakerLy/translate-managa",
-      "description": "Translate Manga",
-      "language": "JavaScript",
-      "stargazers_count": 0,
-      "fork": false,
-      "pushed_at": "2026-11-30T03:48:15Z"
     },
     {
       "name": "SupportDLPikPak",
